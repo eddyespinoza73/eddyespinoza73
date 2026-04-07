@@ -7,7 +7,7 @@
 
 ---
 
-> Backend & full-stack developer with 85% of my Software Engineering degree completed.
+> Backend & full-stack developer with 90% of my Software Engineering degree completed.
 > Passionate about building real-world solutions — from REST APIs to relational databases.
 > Open to junior roles and internships.
 
